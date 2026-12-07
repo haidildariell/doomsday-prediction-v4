@@ -12,12 +12,16 @@ Feb 29, 2100 is lying. Stdlib only, no network, deterministic.
 import os
 
 DATE = "Mar 1, 2100"
-REASON = (
-    "half the world's calendars swear yesterday was Feb 29, "
-    "so a retired almanac printer in Dayton is named Secretary of Dates, "
-    "crossing out the phantom day in red ink on live TV."
-)
 
+# The joke is built in three beats, mirroring the v3 shape:
+# (1) the disaster — 2100 is not a leap year, so Feb 29 never happens;
+# (2) the ascension — an unlikely ordinary person is put in charge;
+# (3) the closing image — a concrete picture the reader can see.
+DISASTER = "half the world's calendars swear yesterday was Feb 29"
+ASCENSION = "a retired almanac printer in Dayton is named Secretary of Dates"
+IMAGE = "crossing out the phantom day in red ink on live TV"
+
+REASON = DISASTER + ", so " + ASCENSION + ", " + IMAGE + "."
 ENTRY = DATE + ": " + REASON
 
 
